@@ -1,0 +1,457 @@
+html{
+
+body{
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+
+body.home {
+  background-image: url("images/universe.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+}
+
+body.life{
+  background-image: url("images/life.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+}
+
+
+
+body.theories{
+  background-image: url("images/dark.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+}
+}
+
+
+.other{
+  background-image: url("images/other.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+}
+
+.navbar ul {
+  width:100vw;
+  list-style-type: none;
+  margin: 0;
+  margin-left: -10px;
+  margin-right: -10px;
+  overflow: hidden;
+  background-color: #ffddbc;
+  
+}
+
+.navbar ul li {
+  float: left;
+}
+
+.navbar ul li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  padding: 14px 16px;
+  font-family: "Times New Roman", Times, serif;
+  word-spacing: 2px;
+  text-decoration: none;
+}
+
+.navbar ul li a:hover {
+  background-color: #ffc891;
+}
+
+.navbar ul li a.active-page{
+  color: #ffffff; /* Your highlight color */
+  background-color: #603000; /* Optional: Change background */
+}
+
+.container{
+  background-color: rgba(255, 255, 255, 0.7); /* White with 50% opacity */
+  padding: 2%; /* Optional: Adds space around the text */
+  border: 15px solid rgb(58, 250, 54, 0.7);
+  width: 58%;
+  margin: auto;
+  animation: slideFromTop 1s ease-out forwards;
+}
+
+
+  /* Keyframes for sliding from top */
+  @keyframes slideFromTop {
+    0% {
+      transform: translateY(-150%); /* Start above the viewport */
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0); /* Final position */
+      opacity: 1;
+    }
+}
+
+.head{
+  background-color: rgb(138, 0, 0);
+  padding: 0.1px;
+  color: white;
+  text-align: center;
+}
+
+h1{
+  font-size: 30px;
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+p{
+  font-size: 20px;
+}
+
+ol{
+  font-size: 20px;
+}
+
+.electo{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+.electo img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.bigbang{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+
+.bigbang img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.double{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+.double img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.question{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+
+.question img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.observable{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+.observable img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.alien img{
+    display: block;           /* Makes the image a block element */
+  margin-left: auto;        /* Auto margins center horizontally */
+  margin-right: auto;
+  object-fit:fill;
+width:1170px;
+height:600px;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+.time{
+max-width: 100%;
+height: auto;
+position: relative;
+height: 0px;
+object-fit: cover;
+left:60.3vw;
+}
+
+.time img{
+object-fit:fill;
+width:15vw;
+height:auto;
+border: 15px solid rgb(58, 250, 54, 0.7);
+}
+
+
+.topshape{
+  margin-top:-10px;
+  margin-left: -10px;
+  width: 100vw; /* Stretches the shape across the full width */
+  height: 20vh; /* Or any height you want for the shape */
+  font-size: 80px;
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  background-color: #ffa74f; /* The color of your shape */
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;    /* Centers vertically */
+  border: 0px solid black; /* For visualization */
+}
+
+
+table {
+    border: 10px solid green;
+    border-collapse: collapse;
+   
+}
+
+td {
+    border: 15px solid rgb(58, 250, 54, 0.7);
+    border-collapse: collapse;
+    height:225px;
+    width:400px;
+    background-color: black;
+}
+
+  .gallery {
+      width: fit-content;
+      border: 10px solid rgb(138, 0, 0);
+      margin:auto;
+  }
+
+
+.title {
+    height: 333px;
+}
+
+table img {
+   width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+
+
+.blur-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 200vh;
+  z-index: -1;
+  background-image: url('images/adromeda.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: -10;
+  filter: blur(4px); /* Adjust blur radius */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+.video{
+  display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */      
+}
+
+.container{
+animation: slideFromTop 1s ease-out forwards;
+}
+
+
+  /* Keyframes for sliding from top */
+  @keyframes slideFromTop {
+    0% {
+      transform: translateY(-150%); /* Start above the viewport */
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0); /* Final position */
+      opacity: 1;
+    }
+  }
+
+
+  .photos{
+animation: slideFromTop 1s ease-out forwards;
+}
+
+
+  /* Keyframes for sliding from top */
+  @keyframes slideFromTop {
+    0% {
+      transform: translateY(-150%); /* Start above the viewport */
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0); /* Final position */
+      opacity: 1;
+    }
+  }
+
+.alien{
+animation: slideFromTop 1s ease-out forwards;
+}
+
+
+  /* Keyframes for sliding from top */
+  @keyframes slideFromTop {
+    0% {
+      transform: translateY(-150%); /* Start above the viewport */
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0); /* Final position */
+      opacity: 1;
+    }
+  }
+
+
+  .video{
+animation: slideFromTop 1s ease-out forwards;
+}
+
+
+  /* Keyframes for sliding from top */
+  @keyframes slideFromTop {
+    0% {
+      transform: translateY(-150%); /* Start above the viewport */
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0); /* Final position */
+      opacity: 1;
+    }
+  }
+
+
+.brain{
+  background-color: black;
+}
+
+
+.brain img{
+  height: 100%;
+  width:100%;
+}
+
+
+
+.sidebar{
+  float:right;
+  margin-left:10px;
+  width:20vw;
+  padding: 5px;
+}
+
+.sidebar table{
+  border: 4px solid black;
+  border-collapse: collapse;
+  width:20vw;
+  height: 100%;
+  
+  
+}
+
+.sidebar td {
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+    height:5vh;
+    width:15vw;
+    background-color: white;
+    font-size: 100%
+}
+
+.sidebar th{
+  color: white;
+  background-color: rgb(138, 0, 0);
+  height:5vh;
+  font-size: 150%;
+  font-weight: bolder;
+}
+
+
+.sidenav {
+  width: 15vw;
+  position: fixed;
+  z-index: 1;
+  top: 30%;
+  left: 0.5%;
+  overflow-x: hidden;
+  padding: 8px 0;
+  background-color: rgb(0, 32, 96);
+  border: 15px solid rgb(58, 250, 54, 0.7);
+  animation: slideFromTop 1s ease-out forwards;
+}
+
+.sidenav a {
+  padding: 6px 8px 6px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #ffffff;
+  display: block;
+}
+.sidenav a:hover {
+  color: rgb(255, 123, 0)
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+
+
